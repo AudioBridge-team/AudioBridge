@@ -1,7 +1,7 @@
 services:
   db:
     container_name: db_container_${MODE}
-    image: postgres:17
+    image: postgres:17-trixie
     restart: always
     volumes:
       - ~/data/db/${DB_NAME}:/var/lib/postgresql/data
